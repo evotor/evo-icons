@@ -1,3 +1,10 @@
+# [1.5.0](https://github.com/evotor/evo-icons/compare/v1.4.0...v1.5.0) (2026-12-15)
+
+
+### Features
+
+* update delete icons (EVOMRKT-9641) ([#10](https://github.com/evotor/evo-icons/issues/10)) ([c6146b4](https://github.com/evotor/evo-icons/commit/c6146b4af1790ae83489b3979922bc43d5eaede7))
+
 # [1.4.0](https://github.com/evotor/evo-icons/compare/v1.3.0...v1.4.0) (2026-11-18)
 
 
